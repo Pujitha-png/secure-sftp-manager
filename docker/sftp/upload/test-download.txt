@@ -1,0 +1,1 @@
+This file is used by automated evaluation to verify streamed downloads.
